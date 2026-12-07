@@ -1,4 +1,5 @@
 ## Hallo 🐛
+☆*: .｡. o(≧▽≦)o .｡.:*☆
 
 - 🐞 I’m currently working on my portfolio
 - 🐜 I’m currently learning shtyuff
