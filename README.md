@@ -40,16 +40,21 @@
 <a href="https://www.microsoft.com/en-ie/microsoft-365/excel"><img src="https://img.shields.io/badge/-MSExcel-107C41?style=flat&logo=googlesheets&logoColor=ffffff"></a>
 
 <br></br>
+## Game Engines
+<br>
+<a href="https://www.unrealengine.com/"><img src="https://img.shields.io/badge/-Unreal%20Engine%205-purple?style=flat&logo=unrealengine&logoColor=ffffff&labelColor=black&color=black"></a>
+<a href="https://unity.com/"><img src="https://img.shields.io/badge/-Unity-262626?style=flat&logo=unity&logoColor=ffffff"></a> 
+<a href="https://godotengine.org/"><img src="https://img.shields.io/badge/-Godot-478CBF?style=flat&logo=godotengine&logoColor=ffffff"></a>
+
+<br></br>
 
 ## Other Stuff
 <br>
 <a href="https://www.autodesk.com/eu/products/maya/"><img src="https://img.shields.io/badge/-Maya-37A5CC?style=flat&logo=autodeskmaya&logoColor=ffffff"></a>
 <a href="https://learn.microsoft.com/en-us/dotnet/csharp/"><img src="https://img.shields.io/badge/-C%23-3B2E58?style=flat&logo=dotnet&logoColor=ffffff"></a>
-<a href="https://unity.com/"><img src="https://img.shields.io/badge/-Unity-262626?style=flat&logo=unity&logoColor=ffffff"></a> 
 <a href="https://www.jetbrains.com/"><img src="https://img.shields.io/badge/-JetBrains-000000?style=flat&logo=jetbrains&logoColor=ffffff"></a>
 <a href="https://netbeans.apache.org/front/main/index.html"><img src="https://img.shields.io/badge/-NetBeans-1B6AC6?style=flat&logo=apachenetbeanside&logoColor=ffffff"></a>
 <a href="https://www.mysql.com/"><img src="https://img.shields.io/badge/-MySQL-4479A1?style=flat&logo=mysql&logoColor=ffffff"></a>
-<a href="https://godotengine.org/"><img src="https://img.shields.io/badge/-Godot-478CBF?style=flat&logo=godotengine&logoColor=ffffff"></a>
 
 <br></br>
 
